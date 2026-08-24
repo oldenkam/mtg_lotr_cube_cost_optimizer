@@ -1,0 +1,35 @@
+{
+  "unique_names": 354,
+  "total_cards": 360,
+  "manapool_unique": 160,
+  "manapool_cards": 160,
+  "manapool_usd": 27.0,
+  "manapool_sellers": 1,
+  "proxy_unique": 194,
+  "proxy_cards": 200,
+  "proxy_unit_usd": 0.75,
+  "proxy_print_usd": 150.0,
+  "proxy_manapool_value_usd": 695.62,
+  "unpriced_cards": 2,
+  "non_lotr_fallback_cards": 0,
+  "proxy_all_usd": 270.0,
+  "estimated_total_usd": 184.12,
+  "manapool_landed_usd": 34.12,
+  "manapool_ship_usd": 5.99,
+  "notes": [
+    "offers:62247 sellers:1238",
+    "selected_sellers:1"
+  ],
+  "optimizer": {
+    "model": "fewest_packages",
+    "seller_count": 1,
+    "subtotal_usd": 27.0,
+    "shipping_usd": 5.99,
+    "fee_usd": 1.13,
+    "manapool_total_usd": 34.12,
+    "proxy_print_usd": 150.0,
+    "all_in_usd": 184.12,
+    "proxy_all_usd": 270.0,
+    "saved_vs_proxy_all_usd": 85.88
+  }
+}

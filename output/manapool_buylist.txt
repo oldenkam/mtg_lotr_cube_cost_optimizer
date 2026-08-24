@@ -1,0 +1,160 @@
+1 Arwen Undómiel (LTR) 194
+1 Arwen's Gift (LTR) 39
+1 Ash Barrens (LTC) 295
+1 Bag End Porter (LTR) 153
+1 Barrow-Blade (LTR) 237
+1 Battle-Scarred Goblin (LTR) 115
+1 Beregond of the Guard (LTC) 9
+1 Bewitching Leechcraft (LTR) 41
+1 Bill Ferny, Bree Swindler (LTR) 42
+1 Bill the Pony (LTR) 3
+1 Birthday Escape (LTR) 43
+1 Bitter Downfall (LTR) 77
+1 Bombadil's Song (LTR) 154
+1 Book of Mazarbul (LTR) 116
+1 Boon of the Wish-Giver (LTC) 185
+1 Breaking of the Fellowship (LTR) 117
+1 Captain of Umbar (LTR) 45
+1 Celeborn the Wise (LTR) 156
+1 Chance-Met Elves (LTR) 157
+1 Cirith Ungol Patrol (LTR) 80
+1 Council's Deliberation (LTR) 46
+1 Deceive the Messenger (LTR) 47
+1 Deep Analysis (LTC) 188
+1 Denethor, Ruling Steward (LTR) 198
+1 Dreadful as the Storm (LTR) 48
+1 Dunland Crebain (LTR) 411
+1 Dúnedain Blade (LTR) 6
+1 Dúnedain Rangers (LTR) 159
+1 East-Mark Cavalier (LTR) 9
+1 Easterling Vanguard (LTR) 83
+1 Eastfarthing Farmer (LTR) 8
+1 Elrond, Lord of Rivendell (LTR) 49
+1 Elven Farsight (LTR) 161
+1 Enraged Huorn (LTR) 162
+1 Ent-Draught Basin (LTR) 238
+1 Erkenbrand, Lord of Westfold (LTR) 123
+1 Errand-Rider of Gondor (LTR) 11
+1 Escape from Orthanc (LTR) 12
+1 Esquire of the King (LTR) 13
+1 Everflowing Chalice (LTC) 278
+1 Evolving Wilds (LTC) 306
+1 Faramir, Field Commander (LTR) 14
+1 Fear, Fire, Foes! (LTR) 125
+1 Flamerush Rider (LTC) 216
+1 Fog on the Barrow-Downs (LTR) 16
+1 Foray of Orcs (LTR) 128
+1 Forbidden Alchemy (LTC) 191
+1 Fortified Village (LTC) 311
+1 Friendly Rivalry (LTR) 204
+1 Frontier Warmonger (LTC) 217
+1 Furycalm Snarl (LTC) 313
+1 Galadhrim Bow (LTR) 167
+1 Galadhrim Guide (LTR) 168
+1 Gandalf's Sanction (LTR) 208
+1 Gandalf, Friend of the Shire (LTR) 308
+1 Gift of Strands (LTR) 170
+1 Gimli's Fury (LTR) 131
+1 Gimli, Counter of Kills (LTR) 129
+1 Gimli, Mournful Avenger (LTR) 209
+1 Glacial Fortress (LTC) 315
+1 Glorfindel, Dauntless Rescuer (LTR) 171
+1 Goblin Cratermaker (LTC) 218
+1 Goblin Dark-Dwellers (LTC) 219
+1 Goblin Fireleaper (LTR) 133
+1 Gollum's Bite (LTR) 85
+1 Gollum, Patient Plotter (LTR) 84
+1 Gorbag of Minas Morgul (LTR) 86
+1 Gothmog, Morgul Lieutenant (LTR) 87
+1 Great Oak Guardian (LTC) 247
+1 Grey Havens Navigator (LTR) 53
+1 Grishnákh, Brash Instigator (LTR) 134
+1 Grond, the Gatebreaker (LTR) 89
+1 Gríma Wormtongue (LTR) 88
+1 Gwaihir the Windlord (LTR) 210
+1 Haldir, Lórien Lieutenant (LTC) 39
+1 Haradrim Spearmaster (LTR) 135
+1 Harsh Mentor (LTC) 221
+1 Hinterland Harbor (LTC) 317
+1 Hithlain Knots (LTR) 54
+1 Hobbit's Sting (LTR) 20
+1 Horses of the Bruinen (LTR) 55
+1 Improvised Club (LTR) 137
+1 Inherited Envelope (LTR) 242
+1 Isildur's Fateful Strike (LTR) 91
+1 Isolation at Orthanc (LTR) 57
+1 Ithilien Kingfisher (LTR) 58
+1 King of the Oathbreakers (LTR) 211
+1 Knights of Dol Amroth (LTR) 432
+1 Landroval, Horizon Witness (LTR) 21
+1 Lash of the Balrog (LTR) 408
+1 Legolas Greenleaf (LTC) 40
+1 Legolas, Counter of Kills (LTR) 212
+1 Lonely Sandbar (LTC) 319
+1 Lost to Legend (LTR) 22
+1 Lothlórien Lookout (LTR) 175
+1 March from the Black Gate (LTR) 94
+1 Meneldor, Swift Savior (LTR) 62
+1 Meriadoc Brandybuck (LTR) 177
+1 Mirrormere Guardian (LTR) 179
+1 Mordor Muster (LTR) 96
+1 Mordor Trebuchet (LTR) 97
+1 Morgul-Knife Wound (LTR) 98
+1 Motivated Pony (LTC) 42
+1 Mushroom Watchdogs (LTR) 180
+1 Nasty End (LTR) 416
+1 Nimrodel Watcher (LTR) 63
+1 Now for Wrath, Now for Ruin! (LTR) 24
+1 Oath of the Grey Host (LTR) 101
+1 Oliphaunt (LTR) 426
+1 Olog-hai Crusher (LTR) 140
+1 Opt (LTC) 194
+1 Orchard Strider (LTC) 253
+1 Pelargir Survivor (LTR) 64
+1 Pippin's Bravery (LTR) 414
+1 Port Town (LTC) 323
+1 Prince Imrahil the Fair (LTR) 219
+1 Protector of Gondor (LTR) 25
+1 Quarrel's End (LTR) 141
+1 Quickbeam, Upstart Ent (LTR) 183
+1 Ranger's Firebrand (LTR) 143
+1 Relentless Rohirrim (LTR) 144
+1 Rohirrim Lancer (LTR) 146
+1 Rush the Room (LTR) 147
+1 Sam's Desperate Rescue (LTR) 105
+1 Samwise the Stouthearted (LTR) 28
+1 Saruman the White (LTR) 67
+1 Secluded Courtyard (LTC) 330
+1 Second Breakfast (LTR) 29
+1 Shadow Summoning (LTR) 226
+1 Shelob's Ambush (LTR) 108
+1 Shineshadow Snarl (LTC) 331
+1 Shire Scarecrow (LTR) 249
+1 Shire Shirriff (LTR) 30
+1 Shortcut to Mushrooms (LTR) 187
+1 Slip On the Ring (LTR) 31
+1 Smite the Deathless (LTR) 148
+1 Snarling Warg (LTR) 109
+1 Soldier of the Grey Host (LTR) 32
+1 Soothing of Sméagol (LTR) 70
+1 Stalwarts of Osgiliath (LTR) 33
+1 Strider, Ranger of the North (LTR) 232
+1 Swarming of Moria (LTR) 150
+1 Tale of Tinúviel (LTR) 34
+1 Terramorphic Expanse (LTC) 337
+1 The Bath Song (LTR) 40
+1 The Grey Havens (LTR) 255
+1 The Mouth of Sauron (LTR) 216
+1 The Torment of Gollum (LTR) 110
+1 Thrill of Possibility (LTC) 229
+1 Théoden, King of Rohan (LTR) 233
+1 Took Reaper (LTR) 35
+1 Treason of Isengard (LTR) 74
+1 Uglúk of the White Hand (LTR) 235
+1 Voracious Fell Beast (LTR) 113
+1 Warbeast of Gorgoroth (LTR) 152
+1 Willow-Wind (LTR) 76
+1 Wizard's Rockets (LTR) 252
+1 Wose Pathfinder (LTR) 190
+1 You Cannot Pass! (LTR) 38
+1 Éomer of the Riddermark (LTR) 121

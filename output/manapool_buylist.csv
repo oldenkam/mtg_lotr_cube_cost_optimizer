@@ -1,0 +1,161 @@
+quantity,name,set,collector_number,unit_price_usd,line_total_usd,available_quantity,manapool_url,seller_id,seller_name,reason
+1,Everflowing Chalice,LTC,278,0.24,0.24,265,https://manapool.com/card/ltc/278/everflowing-chalice,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Frontier Warmonger,LTC,217,0.24,0.24,968,https://manapool.com/card/ltc/217/frontier-warmonger,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Haldir, Lórien Lieutenant",LTC,39,0.24,0.24,554,https://manapool.com/card/ltc/39/haldir-lorien-lieutenant,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Birthday Escape,LTR,43,0.23,0.23,951,https://manapool.com/card/ltr/43/birthday-escape,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Furycalm Snarl,LTC,313,0.23,0.23,464,https://manapool.com/card/ltc/313/furycalm-snarl,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Hinterland Harbor,LTC,317,0.23,0.23,503,https://manapool.com/card/ltc/317/hinterland-harbor,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Secluded Courtyard,LTC,330,0.23,0.23,296,https://manapool.com/card/ltc/330/secluded-courtyard,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Treason of Isengard,LTR,74,0.23,0.23,1697,https://manapool.com/card/ltr/74/treason-of-isengard,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Barrow-Blade,LTR,237,0.22,0.22,1050,https://manapool.com/card/ltr/237/barrow-blade,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Gandalf, Friend of the Shire",LTR,308,0.22,0.22,1295,https://manapool.com/card/ltr/308/gandalf-friend-of-the-shire,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Gimli, Mournful Avenger",LTR,209,0.22,0.22,696,https://manapool.com/card/ltr/209/gimli-mournful-avenger,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Goblin Cratermaker,LTC,218,0.22,0.22,564,https://manapool.com/card/ltc/218/goblin-cratermaker,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Legolas Greenleaf,LTC,40,0.22,0.22,633,https://manapool.com/card/ltc/40/legolas-greenleaf,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Saruman the White,LTR,67,0.22,0.22,1128,https://manapool.com/card/ltr/67/saruman-the-white,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Glacial Fortress,LTC,315,0.21,0.21,263,https://manapool.com/card/ltc/315/glacial-fortress,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Hobbit's Sting,LTR,20,0.21,0.21,1215,https://manapool.com/card/ltr/20/hobbits-sting,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,March from the Black Gate,LTR,94,0.21,0.21,1002,https://manapool.com/card/ltr/94/march-from-the-black-gate,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Meriadoc Brandybuck,LTR,177,0.21,0.21,1269,https://manapool.com/card/ltr/177/meriadoc-brandybuck,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Shineshadow Snarl,LTC,331,0.21,0.21,293,https://manapool.com/card/ltc/331/shineshadow-snarl,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Slip On the Ring,LTR,31,0.21,0.21,1077,https://manapool.com/card/ltr/31/slip-on-the-ring,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Denethor, Ruling Steward",LTR,198,0.20,0.20,933,https://manapool.com/card/ltr/198/denethor-ruling-steward,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Foray of Orcs,LTR,128,0.20,0.20,1187,https://manapool.com/card/ltr/128/foray-of-orcs,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Gorbag of Minas Morgul,LTR,86,0.20,0.20,1219,https://manapool.com/card/ltr/86/gorbag-of-minas-morgul,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Flamerush Rider,LTC,216,0.19,0.19,696,https://manapool.com/card/ltc/216/flamerush-rider,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Gimli, Counter of Kills",LTR,129,0.19,0.19,1164,https://manapool.com/card/ltr/129/gimli-counter-of-kills,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Harsh Mentor,LTC,221,0.19,0.19,459,https://manapool.com/card/ltc/221/harsh-mentor,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Mordor Muster,LTR,96,0.19,0.19,1011,https://manapool.com/card/ltr/96/mordor-muster,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Oliphaunt,LTR,426,0.19,0.19,1194,https://manapool.com/card/ltr/426/oliphaunt,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Voracious Fell Beast,LTR,113,0.19,0.19,1704,https://manapool.com/card/ltr/113/voracious-fell-beast,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Arwen Undómiel,LTR,194,0.18,0.18,1115,https://manapool.com/card/ltr/194/arwen-undomiel,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Council's Deliberation,LTR,46,0.18,0.18,1295,https://manapool.com/card/ltr/46/councils-deliberation,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Easterling Vanguard,LTR,83,0.18,0.18,1648,https://manapool.com/card/ltr/83/easterling-vanguard,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Gandalf's Sanction,LTR,208,0.18,0.18,1061,https://manapool.com/card/ltr/208/gandalfs-sanction,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Gollum's Bite,LTR,85,0.18,0.18,1329,https://manapool.com/card/ltr/85/gollums-bite,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Gothmog, Morgul Lieutenant",LTR,87,0.18,0.18,1204,https://manapool.com/card/ltr/87/gothmog-morgul-lieutenant,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Grishnákh, Brash Instigator",LTR,134,0.18,0.18,1990,https://manapool.com/card/ltr/134/grishnakh-brash-instigator,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Gwaihir the Windlord,LTR,210,0.18,0.18,914,https://manapool.com/card/ltr/210/gwaihir-the-windlord,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Isildur's Fateful Strike,LTR,91,0.18,0.18,588,https://manapool.com/card/ltr/91/isildurs-fateful-strike,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,King of the Oathbreakers,LTR,211,0.18,0.18,551,https://manapool.com/card/ltr/211/king-of-the-oathbreakers,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Knights of Dol Amroth,LTR,432,0.18,0.18,2258,https://manapool.com/card/ltr/432/knights-of-dol-amroth,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Motivated Pony,LTC,42,0.18,0.18,649,https://manapool.com/card/ltc/42/motivated-pony,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Quarrel's End,LTR,141,0.18,0.18,1428,https://manapool.com/card/ltr/141/quarrels-end,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Sam's Desperate Rescue,LTR,105,0.18,0.18,1071,https://manapool.com/card/ltr/105/sams-desperate-rescue,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Beregond of the Guard,LTC,9,0.17,0.17,516,https://manapool.com/card/ltc/9/beregond-of-the-guard,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Bill the Pony,LTR,3,0.17,0.17,1019,https://manapool.com/card/ltr/3/bill-the-pony,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Dúnedain Rangers,LTR,159,0.17,0.17,1351,https://manapool.com/card/ltr/159/dunedain-rangers,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Eastfarthing Farmer,LTR,8,0.17,0.17,1587,https://manapool.com/card/ltr/8/eastfarthing-farmer,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Elven Farsight,LTR,161,0.17,0.17,2102,https://manapool.com/card/ltr/161/elven-farsight,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Fog on the Barrow-Downs,LTR,16,0.17,0.17,1598,https://manapool.com/card/ltr/16/fog-on-the-barrow-downs,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Friendly Rivalry,LTR,204,0.17,0.17,1313,https://manapool.com/card/ltr/204/friendly-rivalry,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Great Oak Guardian,LTC,247,0.17,0.17,649,https://manapool.com/card/ltc/247/great-oak-guardian,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Grey Havens Navigator,LTR,53,0.17,0.17,1353,https://manapool.com/card/ltr/53/grey-havens-navigator,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Gríma Wormtongue,LTR,88,0.17,0.17,1164,https://manapool.com/card/ltr/88/grima-wormtongue,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Hithlain Knots,LTR,54,0.17,0.17,1045,https://manapool.com/card/ltr/54/hithlain-knots,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Port Town,LTC,323,0.17,0.17,469,https://manapool.com/card/ltc/323/port-town,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Samwise the Stouthearted,LTR,28,0.17,0.17,1434,https://manapool.com/card/ltr/28/samwise-the-stouthearted,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Soothing of Sméagol,LTR,70,0.17,0.17,1085,https://manapool.com/card/ltr/70/soothing-of-smeagol,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Stalwarts of Osgiliath,LTR,33,0.17,0.17,1447,https://manapool.com/card/ltr/33/stalwarts-of-osgiliath,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Tale of Tinúviel,LTR,34,0.17,0.17,987,https://manapool.com/card/ltr/34/tale-of-tinuviel,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,The Bath Song,LTR,40,0.17,0.17,1047,https://manapool.com/card/ltr/40/the-bath-song,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,The Mouth of Sauron,LTR,216,0.17,0.17,1755,https://manapool.com/card/ltr/216/the-mouth-of-sauron,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Thrill of Possibility,LTC,229,0.17,0.17,399,https://manapool.com/card/ltc/229/thrill-of-possibility,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Warbeast of Gorgoroth,LTR,152,0.17,0.17,1295,https://manapool.com/card/ltr/152/warbeast-of-gorgoroth,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Bag End Porter,LTR,153,0.16,0.16,1629,https://manapool.com/card/ltr/153/bag-end-porter,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Book of Mazarbul,LTR,116,0.16,0.16,1153,https://manapool.com/card/ltr/116/book-of-mazarbul,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Breaking of the Fellowship,LTR,117,0.16,0.16,1206,https://manapool.com/card/ltr/117/breaking-of-the-fellowship,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Deceive the Messenger,LTR,47,0.16,0.16,1343,https://manapool.com/card/ltr/47/deceive-the-messenger,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Deep Analysis,LTC,188,0.16,0.16,644,https://manapool.com/card/ltc/188/deep-analysis,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Dunland Crebain,LTR,411,0.16,0.16,1831,https://manapool.com/card/ltr/411/dunland-crebain,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Ent-Draught Basin,LTR,238,0.16,0.16,1418,https://manapool.com/card/ltr/238/ent-draught-basin,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Escape from Orthanc,LTR,12,0.16,0.16,1349,https://manapool.com/card/ltr/12/escape-from-orthanc,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Forbidden Alchemy,LTC,191,0.16,0.16,845,https://manapool.com/card/ltc/191/forbidden-alchemy,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Gimli's Fury,LTR,131,0.16,0.16,1316,https://manapool.com/card/ltr/131/gimlis-fury,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Goblin Dark-Dwellers,LTC,219,0.16,0.16,663,https://manapool.com/card/ltc/219/goblin-dark-dwellers,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Horses of the Bruinen,LTR,55,0.16,0.16,1582,https://manapool.com/card/ltr/55/horses-of-the-bruinen,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Improvised Club,LTR,137,0.16,0.16,1173,https://manapool.com/card/ltr/137/improvised-club,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Inherited Envelope,LTR,242,0.16,0.16,1182,https://manapool.com/card/ltr/242/inherited-envelope,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Ithilien Kingfisher,LTR,58,0.16,0.16,1439,https://manapool.com/card/ltr/58/ithilien-kingfisher,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Lost to Legend,LTR,22,0.16,0.16,2052,https://manapool.com/card/ltr/22/lost-to-legend,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Lothlórien Lookout,LTR,175,0.16,0.16,1479,https://manapool.com/card/ltr/175/lothlorien-lookout,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Meneldor, Swift Savior",LTR,62,0.16,0.16,919,https://manapool.com/card/ltr/62/meneldor-swift-savior,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Morgul-Knife Wound,LTR,98,0.16,0.16,1371,https://manapool.com/card/ltr/98/morgul-knife-wound,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Nasty End,LTR,416,0.16,0.16,1344,https://manapool.com/card/ltr/416/nasty-end,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Nimrodel Watcher,LTR,63,0.16,0.16,1515,https://manapool.com/card/ltr/63/nimrodel-watcher,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Now for Wrath, Now for Ruin!",LTR,24,0.16,0.16,1325,https://manapool.com/card/ltr/24/now-for-wrath-now-for-ruin,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Olog-hai Crusher,LTR,140,0.16,0.16,1662,https://manapool.com/card/ltr/140/olog-hai-crusher,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Pippin's Bravery,LTR,414,0.16,0.16,2093,https://manapool.com/card/ltr/414/pippins-bravery,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Prince Imrahil the Fair,LTR,219,0.16,0.16,1901,https://manapool.com/card/ltr/219/prince-imrahil-the-fair,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Ranger's Firebrand,LTR,143,0.16,0.16,1235,https://manapool.com/card/ltr/143/rangers-firebrand,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Shire Shirriff,LTR,30,0.16,0.16,2087,https://manapool.com/card/ltr/30/shire-shirriff,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Shortcut to Mushrooms,LTR,187,0.16,0.16,1295,https://manapool.com/card/ltr/187/shortcut-to-mushrooms,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Smite the Deathless,LTR,148,0.16,0.16,1331,https://manapool.com/card/ltr/148/smite-the-deathless,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Strider, Ranger of the North",LTR,232,0.16,0.16,1312,https://manapool.com/card/ltr/232/strider-ranger-of-the-north,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Terramorphic Expanse,LTC,337,0.16,0.16,1031,https://manapool.com/card/ltc/337/terramorphic-expanse,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,The Grey Havens,LTR,255,0.16,0.16,663,https://manapool.com/card/ltr/255/the-grey-havens,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Willow-Wind,LTR,76,0.16,0.16,1531,https://manapool.com/card/ltr/76/willow-wind,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Éomer of the Riddermark,LTR,121,0.16,0.16,1446,https://manapool.com/card/ltr/121/eomer-of-the-riddermark,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Arwen's Gift,LTR,39,0.15,0.15,1373,https://manapool.com/card/ltr/39/arwens-gift,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Ash Barrens,LTC,295,0.15,0.15,1599,https://manapool.com/card/ltc/295/ash-barrens,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Battle-Scarred Goblin,LTR,115,0.15,0.15,1461,https://manapool.com/card/ltr/115/battle-scarred-goblin,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Bewitching Leechcraft,LTR,41,0.15,0.15,1658,https://manapool.com/card/ltr/41/bewitching-leechcraft,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Bill Ferny, Bree Swindler",LTR,42,0.15,0.15,1410,https://manapool.com/card/ltr/42/bill-ferny-bree-swindler,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Bitter Downfall,LTR,77,0.15,0.15,2199,https://manapool.com/card/ltr/77/bitter-downfall,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Bombadil's Song,LTR,154,0.15,0.15,1297,https://manapool.com/card/ltr/154/bombadils-song,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Boon of the Wish-Giver,LTC,185,0.15,0.15,682,https://manapool.com/card/ltc/185/boon-of-the-wish-giver,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Captain of Umbar,LTR,45,0.15,0.15,1600,https://manapool.com/card/ltr/45/captain-of-umbar,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Celeborn the Wise,LTR,156,0.15,0.15,2527,https://manapool.com/card/ltr/156/celeborn-the-wise,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Chance-Met Elves,LTR,157,0.15,0.15,1624,https://manapool.com/card/ltr/157/chance-met-elves,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Cirith Ungol Patrol,LTR,80,0.15,0.15,1359,https://manapool.com/card/ltr/80/cirith-ungol-patrol,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Dreadful as the Storm,LTR,48,0.15,0.15,1405,https://manapool.com/card/ltr/48/dreadful-as-the-storm,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Dúnedain Blade,LTR,6,0.15,0.15,1335,https://manapool.com/card/ltr/6/dunedain-blade,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,East-Mark Cavalier,LTR,9,0.15,0.15,1609,https://manapool.com/card/ltr/9/east-mark-cavalier,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Elrond, Lord of Rivendell",LTR,49,0.15,0.15,1312,https://manapool.com/card/ltr/49/elrond-lord-of-rivendell,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Enraged Huorn,LTR,162,0.15,0.15,1530,https://manapool.com/card/ltr/162/enraged-huorn,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Erkenbrand, Lord of Westfold",LTR,123,0.15,0.15,2095,https://manapool.com/card/ltr/123/erkenbrand-lord-of-westfold,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Errand-Rider of Gondor,LTR,11,0.15,0.15,1557,https://manapool.com/card/ltr/11/errand-rider-of-gondor,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Esquire of the King,LTR,13,0.15,0.15,1457,https://manapool.com/card/ltr/13/esquire-of-the-king,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Evolving Wilds,LTC,306,0.15,0.15,2321,https://manapool.com/card/ltc/306/evolving-wilds,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Faramir, Field Commander",LTR,14,0.15,0.15,1510,https://manapool.com/card/ltr/14/faramir-field-commander,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Fear, Fire, Foes!",LTR,125,0.15,0.15,1118,https://manapool.com/card/ltr/125/fear-fire-foes,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Fortified Village,LTC,311,0.15,0.15,451,https://manapool.com/card/ltc/311/fortified-village,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Galadhrim Bow,LTR,167,0.15,0.15,1490,https://manapool.com/card/ltr/167/galadhrim-bow,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Galadhrim Guide,LTR,168,0.15,0.15,1579,https://manapool.com/card/ltr/168/galadhrim-guide,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Gift of Strands,LTR,170,0.15,0.15,1441,https://manapool.com/card/ltr/170/gift-of-strands,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Glorfindel, Dauntless Rescuer",LTR,171,0.15,0.15,1403,https://manapool.com/card/ltr/171/glorfindel-dauntless-rescuer,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Goblin Fireleaper,LTR,133,0.15,0.15,1446,https://manapool.com/card/ltr/133/goblin-fireleaper,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Gollum, Patient Plotter",LTR,84,0.15,0.15,1360,https://manapool.com/card/ltr/84/gollum-patient-plotter,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Grond, the Gatebreaker",LTR,89,0.15,0.15,1345,https://manapool.com/card/ltr/89/grond-the-gatebreaker,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Haradrim Spearmaster,LTR,135,0.15,0.15,1510,https://manapool.com/card/ltr/135/haradrim-spearmaster,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Isolation at Orthanc,LTR,57,0.15,0.15,1569,https://manapool.com/card/ltr/57/isolation-at-orthanc,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Landroval, Horizon Witness",LTR,21,0.15,0.15,2199,https://manapool.com/card/ltr/21/landroval-horizon-witness,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Lash of the Balrog,LTR,408,0.15,0.15,2011,https://manapool.com/card/ltr/408/lash-of-the-balrog,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Legolas, Counter of Kills",LTR,212,0.15,0.15,1259,https://manapool.com/card/ltr/212/legolas-counter-of-kills,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Lonely Sandbar,LTC,319,0.15,0.15,1052,https://manapool.com/card/ltc/319/lonely-sandbar,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Mirrormere Guardian,LTR,179,0.15,0.15,1538,https://manapool.com/card/ltr/179/mirrormere-guardian,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Mordor Trebuchet,LTR,97,0.15,0.15,1528,https://manapool.com/card/ltr/97/mordor-trebuchet,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Mushroom Watchdogs,LTR,180,0.15,0.15,1510,https://manapool.com/card/ltr/180/mushroom-watchdogs,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Oath of the Grey Host,LTR,101,0.15,0.15,1165,https://manapool.com/card/ltr/101/oath-of-the-grey-host,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Opt,LTC,194,0.15,0.15,866,https://manapool.com/card/ltc/194/opt,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Orchard Strider,LTC,253,0.15,0.15,721,https://manapool.com/card/ltc/253/orchard-strider,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Pelargir Survivor,LTR,64,0.15,0.15,1558,https://manapool.com/card/ltr/64/pelargir-survivor,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Protector of Gondor,LTR,25,0.15,0.15,1578,https://manapool.com/card/ltr/25/protector-of-gondor,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Quickbeam, Upstart Ent",LTR,183,0.15,0.15,1366,https://manapool.com/card/ltr/183/quickbeam-upstart-ent,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Relentless Rohirrim,LTR,144,0.15,0.15,1616,https://manapool.com/card/ltr/144/relentless-rohirrim,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Rohirrim Lancer,LTR,146,0.15,0.15,1448,https://manapool.com/card/ltr/146/rohirrim-lancer,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Rush the Room,LTR,147,0.15,0.15,1492,https://manapool.com/card/ltr/147/rush-the-room,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Second Breakfast,LTR,29,0.15,0.15,1477,https://manapool.com/card/ltr/29/second-breakfast,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Shadow Summoning,LTR,226,0.15,0.15,1282,https://manapool.com/card/ltr/226/shadow-summoning,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Shelob's Ambush,LTR,108,0.15,0.15,1261,https://manapool.com/card/ltr/108/shelobs-ambush,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Shire Scarecrow,LTR,249,0.15,0.15,1391,https://manapool.com/card/ltr/249/shire-scarecrow,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Snarling Warg,LTR,109,0.15,0.15,1535,https://manapool.com/card/ltr/109/snarling-warg,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Soldier of the Grey Host,LTR,32,0.15,0.15,1559,https://manapool.com/card/ltr/32/soldier-of-the-grey-host,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Swarming of Moria,LTR,150,0.15,0.15,1207,https://manapool.com/card/ltr/150/swarming-of-moria,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,The Torment of Gollum,LTR,110,0.15,0.15,1326,https://manapool.com/card/ltr/110/the-torment-of-gollum,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,"Théoden, King of Rohan",LTR,233,0.15,0.15,1782,https://manapool.com/card/ltr/233/theoden-king-of-rohan,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Took Reaper,LTR,35,0.15,0.15,1756,https://manapool.com/card/ltr/35/took-reaper,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Uglúk of the White Hand,LTR,235,0.15,0.15,1142,https://manapool.com/card/ltr/235/ugluk-of-the-white-hand,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Wizard's Rockets,LTR,252,0.15,0.15,1151,https://manapool.com/card/ltr/252/wizards-rockets,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,Wose Pathfinder,LTR,190,0.15,0.15,2510,https://manapool.com/card/ltr/190/wose-pathfinder,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005
+1,You Cannot Pass!,LTR,38,0.15,0.15,1225,https://manapool.com/card/ltr/38/you-cannot-pass,512d4005-35c8-483c-9d76-753224c8fd9d,,seller_pack:512d4005

@@ -1,0 +1,194 @@
+1 Andúril, Flame of the West
+1 Andúril, Narsil Reforged
+1 Aragorn, Company Leader
+1 Aragorn, the Uniter
+1 Arcane Denial
+1 Arwen, Mortal Queen
+1 Arwen, Weaver of Hope
+1 Assault on Osgiliath
+1 Banishing Light
+1 Barad-dûr
+1 Basalt Monolith
+1 Battlefield Forge
+1 Beast Within
+1 Bilbo's Ring
+1 Bilbo, Retired Burglar
+1 Birds of Paradise
+1 Boromir, Warden of the Tower
+1 Brushland
+1 Call of the Ring
+1 Cast into the Fire
+1 Choked Estuary
+1 Chromatic Lantern
+1 Claim the Precious
+1 Clifftop Retreat
+1 Combat Celebrant
+1 Consider
+1 Corsairs of Umbar
+1 Crumbling Necropolis
+1 Cultivate
+1 Dawn of a New Age
+1 Delighted Halfling
+1 Doors of Durin
+1 Dragonskull Summit
+1 Drowned Catacomb
+1 Eagles of the North
+1 Earthquake
+1 Elanor Gardner
+1 Elrond, Master of Healing
+1 Elven Chorus
+1 Elvish Mariner
+1 Elvish Mystic
+1 Ent's Fury
+1 Entish Restoration
+1 Erebor Flamesmith
+1 Fact or Fiction
+1 Faithless Looting
+1 Fall of Gil-galad
+1 Fangorn, Tree Shepherd
+1 Faramir, Prince of Ithilien
+1 Feed the Swarm
+1 Fiend Hunter
+1 Fiery Inscription
+1 Flame of Anor
+1 Flooded Grove
+1 Flowering of the White Tree
+1 Foreboding Ruins
+1 Frodo, Determined Hero
+1 Frodo, Sauron's Bane
+1 Frostboil Snarl
+1 Fumigate
+1 Galadriel of Lothlórien
+1 Galadriel, Gift-Giver
+1 Gandalf the Grey
+1 Gandalf the White
+1 Gandalf, White Rider
+1 Generous Ent
+1 Gilded Goose
+1 Gilraen, Dúnedain Protector
+1 Gimli of the Glittering Caves
+1 Gimli's Axe
+1 Glamdring
+1 Glorious Gale
+1 Glóin, Dwarf Emissary
+1 Go for the Throat
+1 Goldberry, River-Daughter
+1 Great Hall of the Citadel
+1 Gríma, Saruman's Footman
+1 Guttersnipe
+1 Gwaihir, Greatest of the Eagles
+1 Haunt of the Dead Marshes
+1 Heirloom Blade
+1 Henneth Annûn
+1 Horn of Gondor
+1 Horn of the Mark
+1 Inscription of Abundance
+1 Ioreth of the Healing House
+1 Isolated Chapel
+1 Languish
+1 Legolas, Master Archer
+1 Lembas
+1 Lightning Greaves
+1 Lobelia Sackville-Baggins
+1 Lord of the Nazgûl
+1 Lossarnach Captain
+1 Lórien Revealed
+1 Many Partings
+1 Mauhúr, Uruk-hai Captain
+1 Merry, Esquire of Rohan
+1 Minas Tirith
+1 Minas Tirith Garrison
+1 Mind Stone
+1 Mines of Moria
+1 Mirkwood Bats
+1 Mirkwood Spider
+1 Mists of Lórien
+1 Mithril Coat
+1 Monstrosity of the Lake
+1 Moria Marauder
+1 Mount Doom
+1 Murmuring Bosk
+1 Mystic Confluence
+4 Nazgûl
+1 Necroblossom Snarl
+1 Night's Whisper
+1 Of Herbs and Stewed Rabbit
+1 Old Man Willow
+1 One Ring to Rule Them All
+1 Orcish Bowmasters
+1 Orcish Medicine
+1 Orcish Siegemaster
+1 Palantír of Orthanc
+1 Path to Exile
+1 Paths of the Dead
+1 Peregrin Took
+1 Phial of Galadriel
+1 Pippin, Guard of the Citadel
+1 Prairie Stream
+1 Preordain
+1 Press the Enemy
+1 Pristine Talisman
+1 Radagast the Brown
+1 Rally at the Hornburg
+1 Rangers of Ithilien
+1 Rapacious Guest
+1 Reanimate
+1 Reclamation Sage
+1 Relic of Sauron
+1 Reprieve
+1 Revive the Shire
+1 Riders of Rohan
+1 Ringwraiths
+1 Rise of the Witch-king
+1 Rivendell
+1 Rosie Cotton of South Lane
+1 Samwise Gamgee
+1 Sandsteppe Citadel
+1 Saradoc, Master of Buckland
+1 Saruman's Trickery
+1 Sauron's Ransom
+1 Sauron, the Dark Lord
+1 Sauron, the Lidless Eye
+1 Sauron, the Necromancer
+1 Scroll of Isildur
+1 Shared Animosity
+1 Shelob, Child of Ungoliant
+1 Shelob, Dread Weaver
+4 Shire Terrace
+1 Siege-Gang Commander
+1 Sméagol, Helpful Guide
+1 Spiteful Banditry
+1 Stern Scolding
+1 Stew the Coneys
+1 Sting, the Glinting Dagger
+1 Sulfur Falls
+1 Sunpetal Grove
+1 Surrounded by Orcs
+1 Swords to Plowshares
+1 The Balrog, Durin's Bane
+1 The Battle of Bywater
+1 The Black Breath
+1 The Gaffer
+1 The One Ring
+1 The Shire
+1 There and Back Again
+1 Tireless Provisioner
+1 Treebeard, Gracious Host
+1 Troll of Khazad-dûm
+1 Underground River
+1 Uruk-hai Berserker
+1 Village Bell-Ringer
+1 Vineglimmer Snarl
+1 War of the Last Alliance
+1 Warg Rider
+1 Wayfarer's Bauble
+1 Westfold Rider
+1 Whispersilk Cloak
+1 Witch-king of Angmar
+1 Woodland Cemetery
+1 Worn Powerstone
+1 Zealous Conscripts
+1 Éomer, Marshal of Rohan
+1 Éowyn, Fearless Knight
+1 Éowyn, Lady of Rohan
+1 Éowyn, Shieldmaiden

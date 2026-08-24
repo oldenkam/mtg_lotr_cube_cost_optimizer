@@ -1,0 +1,14 @@
+[
+  {
+    "subtotal_cents": 2700,
+    "shipping_cents": 599,
+    "fee_cents": 113,
+    "total_cents": 3412,
+    "seller_count": 1,
+    "cart_lines": 160,
+    "model": "fewest_packages",
+    "url": "https://manapool.com/api/v1/buyer/optimizer",
+    "seconds": 88.8,
+    "ok": true
+  }
+]

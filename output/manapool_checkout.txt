@@ -1,0 +1,18 @@
+ManaPool checkout (do not purchase from this script)
+
+160 cards from one US seller. ManaPool fewest-packages quote:
+  cards     $27.00
+  shipping  $5.99
+  fees      $1.13
+  total     $34.12   (1 package)
+
+Seller id: 512d4005-35c8-483c-9d76-753224c8fd9d
+(ManaPool has no public "buy from this seller" API. These 160 printings
+are ones that seller actually lists. Add them to cart, then Optimize →
+fewest packages so they stay in one shipment.)
+
+Paste manapool_buylist.txt into a cart / deck importer, or open the URLs
+in manapool_buylist.csv. Conditions: English, nonfoil, NM or LP.
+
+Remaining 200 cube copies: paste proxy_buylist.txt into Printing Proxies
+($0.75/card at the 200-copy tier ≈ $150 + their shipping).
